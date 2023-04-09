@@ -319,3 +319,6 @@ genfscon sysfs /devices/platform/soc/ae94000.qcom,mdss_dsi_ctrl0/uio/uio1/name u
 genfscon sysfs /power/disk  u:object_r:vendor_sysfs_power_disk:s0
 genfscon sysfs /power/image_size    u:object_r:vendor_sysfs_power_imagesize:s0
 genfscon proc /sys/vm/swappiness    u:object_r:vendor_proc_swappiness:s0
+
+# UFS
+genfscon sysfs /devices/platform/soc/1d84000.ufshc/host0/target0:0:0/0:0:0:0/block/sda/queue/discard_max_bytes u:object_r:vendor_sysfs_mmc_host:s0
